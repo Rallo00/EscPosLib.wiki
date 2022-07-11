@@ -24,7 +24,7 @@ Printer yourPrinter = new Printer("YourIpAddress");
 Printer yourPrinter = new Printer("YourIpAddress", 9100);
 ```
 
-## The Functions/Methods
+## About functions
 ```cs 
 public void Reset()
 ```
@@ -35,13 +35,3 @@ This operation initializes the printer and resets the whole existing BUFFER (by 
 
 This function will need to be called as the first after creating the `Printer` object.
 
-```cs 
-//Print the current data buffer.
-public void Print() {}
-
-//Print the current data buffer and cut the paper.
-public void PrintAndCut() {}
-
-//Get the printer buffer until this moment. Returns a string containing all the decimal bytes within the printer buffer.
-public void GetCurrentBuffer() {}
-```
