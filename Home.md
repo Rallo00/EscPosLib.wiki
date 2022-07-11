@@ -35,3 +35,5 @@ This operation initializes the printer and resets the whole existing BUFFER (by 
 
 This function will need to be called as the first after creating the `Printer` object.
 
+![receipt](https://user-images.githubusercontent.com/106067524/178227244-2d1b31a1-aba7-4ec3-af48-6028401c6f47.png)
+
