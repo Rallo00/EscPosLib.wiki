@@ -28,4 +28,20 @@ Printer yourPrinter = new Printer("YourIpAddress", 9100);
 ```cs 
 public void Reset()
 ```
-This operation resets the whole BUFFER (by deleting it)
+This operation initializes the printer and resets the whole existing BUFFER (by deleting it) is also deletes information such as:
+- QR-Codes in the printer image storage area;
+- Barcodes in the printer image storage area;
+- Region information (if not specified in the `Region` property of the `Printer` object);
+
+This function will need to be called as the first after creating the `Printer` object.
+
+```cs 
+//Print the current data buffer.
+public void Print() {}
+
+//Print the current data buffer and cut the paper.
+public void PrintAndCut() {}
+
+//Get the printer buffer until this moment. Returns a string containing all the decimal bytes within the printer buffer.
+public void GetCurrentBuffer() {}
+```
